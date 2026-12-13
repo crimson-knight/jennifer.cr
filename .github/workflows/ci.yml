@@ -23,12 +23,12 @@ jobs:
 
     steps:
       - name: Install Crystal
-        uses: oprypin/install-crystal@v1
+        uses: oprypin/install-crystal@47f17b5ecff0cc09e96fa95f5220311329bf4bc8 # v1
         with:
           crystal: 1.8.2
 
       - name: Donwload sources
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
       - name: Check formatting
         if: ${{ matrix.linter }}
@@ -129,12 +129,12 @@ jobs:
         run: export ${{ matrix.other }}
 
       - name: Install Crystal
-        uses: oprypin/install-crystal@v1
+        uses: oprypin/install-crystal@47f17b5ecff0cc09e96fa95f5220311329bf4bc8 # v1
         with:
           crystal: ${{matrix.crystal_version}}
 
       - name: Donwload sources
-        uses: actions/checkout@v2
+        uses: actions/checkout@0717577d45739eb3c851188b29f50ed6c0b2194e # v2
 
       - name: Install dependencies
         run: |
@@ -151,7 +151,7 @@ jobs:
 
       - name: Install PostgreSQL
         if: ${{ matrix.DB == 'postgres' || matrix.pair }}
-        uses: Daniel-Marynicz/postgresql-action@master
+        uses: Daniel-Marynicz/postgresql-action@fcac9ac7d2db5031132953bc7cfe88f77a65badc # master
         with:
           postgres_image_tag: '12'
           postgres_user: ${{ env.DB_USER }}

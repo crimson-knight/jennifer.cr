@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: "Generate and publish docs"
-        uses: imdrasil/release-docs-action@main
+        uses: imdrasil/release-docs-action@83a2ec7161d29e6d8990d469673990fa1504c4b5 # main
         with:
           project_name: jennifer.cr
           github_token: ${{ secrets.DOC_KEY }}
